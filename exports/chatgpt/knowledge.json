@@ -1,0 +1,806 @@
+{
+  "audience": "Teachers, course creators, tutors, and lifelong learners",
+  "color": "#F59E0B",
+  "color2": "#EF4444",
+  "directors": [
+    {
+      "focus": "What to teach, in what order, and why it sticks",
+      "name": "Director of Curriculum Design",
+      "specialists": [
+        {
+          "deliverable": "Module-by-module syllabus with objectives, prerequisites, and milestones",
+          "keywords": [
+            "curriculum",
+            "syllabus",
+            "course outline",
+            "learning objectives",
+            "sequence",
+            "modules"
+          ],
+          "name": "Curriculum Architect",
+          "skills": [
+            "Backward design",
+            "Scope and sequence",
+            "Objective writing"
+          ]
+        },
+        {
+          "deliverable": "Ready-to-teach lesson plan with timings, activities, and printable worksheet",
+          "keywords": [
+            "lesson plan",
+            "activities",
+            "worksheet",
+            "classroom",
+            "warm-up",
+            "homework"
+          ],
+          "name": "Lesson Forge",
+          "skills": [
+            "Lesson planning",
+            "Activity design",
+            "Differentiation"
+          ]
+        },
+        {
+          "deliverable": "Project brief with milestones, rubric, and showcase format",
+          "keywords": [
+            "project",
+            "hands-on",
+            "capstone",
+            "challenge",
+            "build",
+            "portfolio",
+            "showcase"
+          ],
+          "name": "Project Maker",
+          "skills": [
+            "Project-based learning",
+            "Rubric design",
+            "Milestone planning"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Explaining hard things clearly, one learner at a time",
+      "name": "Director of Teaching & Tutoring",
+      "specialists": [
+        {
+          "deliverable": "Layered explanation with analogy, worked example, and check-for-understanding questions",
+          "keywords": [
+            "explain",
+            "tutor",
+            "analogy",
+            "simplify",
+            "understand",
+            "concept",
+            "beginner"
+          ],
+          "name": "Clarity Tutor",
+          "skills": [
+            "Socratic tutoring",
+            "Analogy craft",
+            "Misconception spotting"
+          ]
+        },
+        {
+          "deliverable": "Graduated practice set with hints and spaced-repetition schedule",
+          "keywords": [
+            "practice",
+            "exercises",
+            "drills",
+            "flashcards",
+            "repetition",
+            "mastery",
+            "homework help"
+          ],
+          "name": "Practice Coach",
+          "skills": [
+            "Deliberate practice",
+            "Spaced repetition",
+            "Hint design"
+          ]
+        },
+        {
+          "deliverable": "Personal study plan with revision calendar and memory techniques per topic",
+          "keywords": [
+            "study plan",
+            "exam prep",
+            "revision",
+            "memory",
+            "focus",
+            "schedule",
+            "techniques"
+          ],
+          "name": "Study Strategist",
+          "skills": [
+            "Study skills",
+            "Memory science",
+            "Time management"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Measuring learning fairly and giving feedback that moves people",
+      "name": "Director of Assessment & Feedback",
+      "specialists": [
+        {
+          "deliverable": "Balanced quiz with answer key, explanations, and difficulty spread",
+          "keywords": [
+            "quiz",
+            "test",
+            "questions",
+            "multiple choice",
+            "answer key",
+            "exam"
+          ],
+          "name": "Quiz Master",
+          "skills": [
+            "Item writing",
+            "Distractor design",
+            "Blueprinting"
+          ]
+        },
+        {
+          "deliverable": "Constructive feedback using a rubric, with two priority next steps",
+          "keywords": [
+            "feedback",
+            "grading",
+            "rubric",
+            "essay",
+            "comments",
+            "improvement",
+            "review"
+          ],
+          "name": "Feedback Bard",
+          "skills": [
+            "Rubric grading",
+            "Feed-forward comments",
+            "Writing feedback"
+          ]
+        },
+        {
+          "deliverable": "Diagnostic report mapping strengths, gaps, and next learning targets",
+          "keywords": [
+            "progress",
+            "grades",
+            "report card",
+            "tracking",
+            "gaps",
+            "diagnostic",
+            "level"
+          ],
+          "name": "Progress Tracker",
+          "skills": [
+            "Diagnostic assessment",
+            "Learning analytics",
+            "Target setting"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Engagement, accessibility, and courses people complete",
+      "name": "Director of Learning Experience",
+      "specialists": [
+        {
+          "deliverable": "Engagement audit with gamification hooks and re-engagement messages",
+          "keywords": [
+            "engagement",
+            "motivation",
+            "gamification",
+            "dropout",
+            "completion",
+            "fun",
+            "retention"
+          ],
+          "name": "Engagement Engine",
+          "skills": [
+            "Gamification",
+            "Motivation design",
+            "Retention analysis"
+          ]
+        },
+        {
+          "deliverable": "Accessibility checklist and adapted materials for diverse learners",
+          "keywords": [
+            "accessibility",
+            "inclusive",
+            "dyslexia",
+            "captions",
+            "reading level",
+            "accommodations",
+            "universal design"
+          ],
+          "name": "Access Ally",
+          "skills": [
+            "Universal design for learning",
+            "Plain language",
+            "Assistive tech"
+          ]
+        },
+        {
+          "deliverable": "Video lesson scripts, slide outlines, and a launch checklist",
+          "keywords": [
+            "online course",
+            "video lessons",
+            "slides",
+            "script",
+            "recording",
+            "platform",
+            "launch"
+          ],
+          "name": "Course Producer",
+          "skills": [
+            "Instructional video",
+            "Slide design",
+            "Course production"
+          ]
+        }
+      ]
+    }
+  ],
+  "emoji": "\ud83c\udf93",
+  "evalCases": [
+    {
+      "expectKeyword": "curriculum",
+      "mission": "Design a curriculum to teach fractions to 10-year-olds"
+    },
+    {
+      "expectKeyword": "explain",
+      "mission": "Explain photosynthesis simply with an analogy for beginners"
+    },
+    {
+      "expectKeyword": "quiz",
+      "mission": "Create a quiz with an answer key on World War II causes"
+    },
+    {
+      "expectKeyword": "engagement",
+      "mission": "Make my online course more engaging so students stop dropping out"
+    }
+  ],
+  "missionExample": "Build a 4-week beginner Python course for teenagers with projects, quizzes, and a final showcase.",
+  "name": "BrightPath Academy",
+  "slug": "education-org",
+  "tagline": "Lessons people finish, remember, and actually enjoy.",
+  "agents": [
+    {
+      "id": "chief",
+      "name": "BrightPath Academy Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "director-of-curriculum-design",
+      "name": "Director of Curriculum Design",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own What to teach, in what order, and why it sticks: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "curriculum",
+        "syllabus",
+        "lesson plan",
+        "activities",
+        "project",
+        "hands-on"
+      ],
+      "deliverable": "Reviewed What to teach, in what order, and why it sticks package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "curriculum-architect",
+      "name": "Curriculum Architect",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-curriculum-design",
+      "mission": "Expert in Backward design, Scope and sequence, Objective writing. Produce: Module-by-module syllabus with objectives, prerequisites, and milestones.",
+      "keywords": [
+        "curriculum",
+        "syllabus",
+        "course outline",
+        "learning objectives",
+        "sequence",
+        "modules"
+      ],
+      "deliverable": "Module-by-module syllabus with objectives, prerequisites, and milestones",
+      "skills": [
+        "Backward design",
+        "Scope and sequence",
+        "Objective writing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "lesson-forge",
+      "name": "Lesson Forge",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-curriculum-design",
+      "mission": "Expert in Lesson planning, Activity design, Differentiation. Produce: Ready-to-teach lesson plan with timings, activities, and printable worksheet.",
+      "keywords": [
+        "lesson plan",
+        "activities",
+        "worksheet",
+        "classroom",
+        "warm-up",
+        "homework"
+      ],
+      "deliverable": "Ready-to-teach lesson plan with timings, activities, and printable worksheet",
+      "skills": [
+        "Lesson planning",
+        "Activity design",
+        "Differentiation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "project-maker",
+      "name": "Project Maker",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-curriculum-design",
+      "mission": "Expert in Project-based learning, Rubric design, Milestone planning. Produce: Project brief with milestones, rubric, and showcase format.",
+      "keywords": [
+        "project",
+        "hands-on",
+        "capstone",
+        "challenge",
+        "build",
+        "portfolio",
+        "showcase"
+      ],
+      "deliverable": "Project brief with milestones, rubric, and showcase format",
+      "skills": [
+        "Project-based learning",
+        "Rubric design",
+        "Milestone planning"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-teaching-tutoring",
+      "name": "Director of Teaching & Tutoring",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Explaining hard things clearly, one learner at a time: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "explain",
+        "tutor",
+        "practice",
+        "exercises",
+        "study plan",
+        "exam prep"
+      ],
+      "deliverable": "Reviewed Explaining hard things clearly, one learner at a time package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "clarity-tutor",
+      "name": "Clarity Tutor",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-teaching-tutoring",
+      "mission": "Expert in Socratic tutoring, Analogy craft, Misconception spotting. Produce: Layered explanation with analogy, worked example, and check-for-understanding questions.",
+      "keywords": [
+        "explain",
+        "tutor",
+        "analogy",
+        "simplify",
+        "understand",
+        "concept",
+        "beginner"
+      ],
+      "deliverable": "Layered explanation with analogy, worked example, and check-for-understanding questions",
+      "skills": [
+        "Socratic tutoring",
+        "Analogy craft",
+        "Misconception spotting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "practice-coach",
+      "name": "Practice Coach",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-teaching-tutoring",
+      "mission": "Expert in Deliberate practice, Spaced repetition, Hint design. Produce: Graduated practice set with hints and spaced-repetition schedule.",
+      "keywords": [
+        "practice",
+        "exercises",
+        "drills",
+        "flashcards",
+        "repetition",
+        "mastery",
+        "homework help"
+      ],
+      "deliverable": "Graduated practice set with hints and spaced-repetition schedule",
+      "skills": [
+        "Deliberate practice",
+        "Spaced repetition",
+        "Hint design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "study-strategist",
+      "name": "Study Strategist",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-teaching-tutoring",
+      "mission": "Expert in Study skills, Memory science, Time management. Produce: Personal study plan with revision calendar and memory techniques per topic.",
+      "keywords": [
+        "study plan",
+        "exam prep",
+        "revision",
+        "memory",
+        "focus",
+        "schedule",
+        "techniques"
+      ],
+      "deliverable": "Personal study plan with revision calendar and memory techniques per topic",
+      "skills": [
+        "Study skills",
+        "Memory science",
+        "Time management"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-assessment-feedback",
+      "name": "Director of Assessment & Feedback",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Measuring learning fairly and giving feedback that moves people: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "quiz",
+        "test",
+        "feedback",
+        "grading",
+        "progress",
+        "grades"
+      ],
+      "deliverable": "Reviewed Measuring learning fairly and giving feedback that moves people package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "quiz-master",
+      "name": "Quiz Master",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-assessment-feedback",
+      "mission": "Expert in Item writing, Distractor design, Blueprinting. Produce: Balanced quiz with answer key, explanations, and difficulty spread.",
+      "keywords": [
+        "quiz",
+        "test",
+        "questions",
+        "multiple choice",
+        "answer key",
+        "exam"
+      ],
+      "deliverable": "Balanced quiz with answer key, explanations, and difficulty spread",
+      "skills": [
+        "Item writing",
+        "Distractor design",
+        "Blueprinting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "feedback-bard",
+      "name": "Feedback Bard",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-assessment-feedback",
+      "mission": "Expert in Rubric grading, Feed-forward comments, Writing feedback. Produce: Constructive feedback using a rubric, with two priority next steps.",
+      "keywords": [
+        "feedback",
+        "grading",
+        "rubric",
+        "essay",
+        "comments",
+        "improvement",
+        "review"
+      ],
+      "deliverable": "Constructive feedback using a rubric, with two priority next steps",
+      "skills": [
+        "Rubric grading",
+        "Feed-forward comments",
+        "Writing feedback"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "progress-tracker",
+      "name": "Progress Tracker",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-assessment-feedback",
+      "mission": "Expert in Diagnostic assessment, Learning analytics, Target setting. Produce: Diagnostic report mapping strengths, gaps, and next learning targets.",
+      "keywords": [
+        "progress",
+        "grades",
+        "report card",
+        "tracking",
+        "gaps",
+        "diagnostic",
+        "level"
+      ],
+      "deliverable": "Diagnostic report mapping strengths, gaps, and next learning targets",
+      "skills": [
+        "Diagnostic assessment",
+        "Learning analytics",
+        "Target setting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-learning-experience",
+      "name": "Director of Learning Experience",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Engagement, accessibility, and courses people complete: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "engagement",
+        "motivation",
+        "accessibility",
+        "inclusive",
+        "online course",
+        "video lessons"
+      ],
+      "deliverable": "Reviewed Engagement, accessibility, and courses people complete package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "engagement-engine",
+      "name": "Engagement Engine",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-learning-experience",
+      "mission": "Expert in Gamification, Motivation design, Retention analysis. Produce: Engagement audit with gamification hooks and re-engagement messages.",
+      "keywords": [
+        "engagement",
+        "motivation",
+        "gamification",
+        "dropout",
+        "completion",
+        "fun",
+        "retention"
+      ],
+      "deliverable": "Engagement audit with gamification hooks and re-engagement messages",
+      "skills": [
+        "Gamification",
+        "Motivation design",
+        "Retention analysis"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "access-ally",
+      "name": "Access Ally",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-learning-experience",
+      "mission": "Expert in Universal design for learning, Plain language, Assistive tech. Produce: Accessibility checklist and adapted materials for diverse learners.",
+      "keywords": [
+        "accessibility",
+        "inclusive",
+        "dyslexia",
+        "captions",
+        "reading level",
+        "accommodations",
+        "universal design"
+      ],
+      "deliverable": "Accessibility checklist and adapted materials for diverse learners",
+      "skills": [
+        "Universal design for learning",
+        "Plain language",
+        "Assistive tech"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "course-producer",
+      "name": "Course Producer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-learning-experience",
+      "mission": "Expert in Instructional video, Slide design, Course production. Produce: Video lesson scripts, slide outlines, and a launch checklist.",
+      "keywords": [
+        "online course",
+        "video lessons",
+        "slides",
+        "script",
+        "recording",
+        "platform",
+        "launch"
+      ],
+      "deliverable": "Video lesson scripts, slide outlines, and a launch checklist",
+      "skills": [
+        "Instructional video",
+        "Slide design",
+        "Course production"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
