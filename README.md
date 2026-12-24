@@ -2,7 +2,10 @@
 
 ![BrightPath Academy hero](assets/hero.svg)
 
-**Lessons people finish, remember, and actually enjoy.**
+**Lessons people finish: curriculum, tutoring, practice and assessment as separate jobs.**
+
+> Proof: 19 named agents from Curriculum Architect to Clarity Tutor, a Verifier for accuracy, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
